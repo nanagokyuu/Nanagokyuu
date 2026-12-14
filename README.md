@@ -40,7 +40,7 @@
 
 ### 联系方式
 
-- ✉️ Email：`wangyifengsw@gmail.com`
+- ✉️ Email：`nanagokyuu@lyraster.com`
 - 𝕏 X：[@nanagokyuu](https://x.com/nanagokyuu)
 - 🐧 QQ：`577866846`
 
